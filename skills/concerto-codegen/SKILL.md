@@ -19,7 +19,7 @@ Generate downstream artifacts from [Concerto](https://github.com/accordproject/c
 
 ## Supported targets
 
-`typescript`, `java`, `go`, `jsonschema`, `openapi`, `graphql`, `plantuml`, `csharp`, `xmlschema`, `protobuf`, `markdown`, `mermaid`, `avro`, `odata`, `rust`
+`typescript`, `java`, `golang`, `jsonschema`, `openapi`, `graphql`, `plantuml`, `csharp`, `xmlschema`, `protobuf`, `markdown`, `mermaid`, `avro`, `odata`, `rust`, `vocabulary`
 
 ## Approach
 
@@ -37,7 +37,7 @@ Generate downstream artifacts from [Concerto](https://github.com/accordproject/c
 
 ## Reference
 
-- [Concerto CLI generate](https://github.com/accordproject/concerto/tree/main/packages/concerto-cli)
+- [Concerto CLI generate](https://github.com/accordproject/concerto-cli)
 - Tracking issue: [accordproject/concerto#1225](https://github.com/accordproject/concerto/issues/1225)
 
 ## Out of scope
