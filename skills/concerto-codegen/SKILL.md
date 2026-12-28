@@ -32,7 +32,11 @@ Generate downstream artifacts from [Concerto](https://github.com/accordproject/c
      --target <target> \
      --output <dir>
    ```
-4. **Wire it into the build** — add an npm script like `"generate:types": "concerto-cli compile ..."` so artifacts stay in sync.
+4. **Wire it into the build** — install the CLI with `npm install --save-dev @accordproject/concerto-cli`, then add an npm script so artifacts stay in sync. The installed command is `concerto`:
+   ```json
+   "generate:types": "concerto compile --model model.cto --target typescript --output generated"
+   ```
+   CLI 4.2 exits with code 0 even when `compile` fails, so the build would carry on with the old files. Delete the output directory before each run: a failed run then leaves no files, and the next step that needs them stops the build. Only do this if the directory holds nothing but generated files.
 5. **Decide on git tracking** — generated files are often `.gitignore`d but checked-in is acceptable; ask the user.
 
 ## Reference
